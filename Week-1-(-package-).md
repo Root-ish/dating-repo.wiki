@@ -8,6 +8,21 @@ Hierna konden we Javascript libraries installeren zoals, camelcase en Nodemon. N
 
 Als laatsten voegden we een license en een .gitignore file toe.
 
+## Drinkers - Job story
+
+Voor mijn app heb ik een aantal features nodig : 
+- Een vragenlijst kunnen afnemen en opslaan. ( Een array ? )
+- Twee vragenlijsten ( Arrays ) met elkaar kunnen vergelijken en de overeenkomst kunnen weergeven.
+- Het aanmaken van een profiel.
+- Een chat functie.
+
+Hiervoor heb ik ieder geval de volgende NPM paketen nodig : 
+- CamelCase
+- Express
+- ...
+
+## Learnyounode
+
 De learnyounode opdracht was echter wat lastiger maar dit lukte uiteindelijk aan de hand van een paar youtube tutorials wel.
 
 [Learnyounode tutorials](https://www.youtube.com/watch?v=TXzYoP7C5zE&list=PLlidO7ztn-FENOH8yvg260frkkbb_j-PJ)
