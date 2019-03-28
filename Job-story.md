@@ -1,5 +1,5 @@
 <div align="center">
- <img src="https://github.com/Root-ish/dating-repo/blob/master/static/images/logo.svg" alt="Surfboard logo" width=100% height=auto>
+ <img src="https://github.com/Root-ish/dating-repo/blob/master/logo-color.png" alt="Drinkers logo" width=50% height=auto>
 </div>
 
 ## Concept Drinkers, serious about dating
@@ -14,3 +14,7 @@ When a users beer profile corresponds more than 60% with another users beer prof
 ### Flow
 
 User completes beer profile questions, > Users beer profile matches >60% with another users beer profile > Users get matched-up and are able to chat with each other. 
+
+<div align="center">
+ <img src="https://github.com/Root-ish/dating-repo/blob/master/IMG_0400.jpg" alt=“Drinkers logo” width=50% height=auto>
+</div>
