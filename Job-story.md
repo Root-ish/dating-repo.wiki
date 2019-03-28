@@ -1,7 +1,3 @@
-<div align="center">
- <img src="https://github.com/Root-ish/dating-repo/blob/master/logo-color.png" alt="Drinkers logo" width=50% height=auto>
-</div>
-
 ## Concept Drinkers, serious about dating
 
 Aan de hand van mijn concept wat ik vorig jaar bij project Tech heb uitgewerkt, heb ik een jobstory gecreëerd.
