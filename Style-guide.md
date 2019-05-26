@@ -5,5 +5,12 @@ Colors :
 
 
 Gradient background : 
-<h1 style="color:blue;">Derp
-</h1>
+
+
+
+Font : 
+
+
+
+I used the Lato font, provided by Google.
+Google Fonts. (n.d.). Retrieved May 26, 2019, from https://fonts.google.com/specimen/Lato?
