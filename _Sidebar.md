@@ -15,5 +15,7 @@
 ## Tech
 
 - [Mongoose scheme](https://github.com/Root-ish/dating-repo/wiki/Mongoose-scheme)
-- [Mongoose scheme](https://github.com/Root-ish/dating-repo/wiki/Mongoose-scheme)
-- [Mongoose scheme](https://github.com/Root-ish/dating-repo/wiki/Mongoose-scheme)
+- [Routing](https://github.com/Root-ish/dating-repo/wiki/Routing)
+- [Sessions](https://github.com/Root-ish/dating-repo/wiki/Sesions)
+- [Underscore](https://github.com/Root-ish/dating-repo/wiki/Underscore)
+- [API fetching](https://github.com/Root-ish/dating-repo/wiki/API-Fetching)
