@@ -4,7 +4,7 @@
 - [Style Guide](https://github.com/Root-ish/dating-repo/wiki/Style-guide)
 - [Requirement list](https://github.com/Root-ish/dating-repo/wiki/Requirement-list)
 - [Usability Testing](https://github.com/Root-ish/dating-repo/wiki/Usability-testing)
-- [Usability Testing](https://github.com/Root-ish/dating-repo/wiki/Usability-testing)
+- [Persona](https://github.com/Root-ish/dating-repo/wiki/Persona)
 
 ### Job stories
 - [Memer](https://github.com/Root-ish/dating-repo/wiki/Memer)
