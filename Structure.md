@@ -15,3 +15,5 @@ In the controller folder I declared the routes and their specifications
 In the models folder is the mongoose scheme located.
 In the static folder I placed all the static content, such as images and styling. (CSS)
 And lastly in the views folder are the eps files.
+
+![Folder structure](https://github.com/Root-ish/dating-repo/blob/master/repo-files/images/folder-structure.png)
