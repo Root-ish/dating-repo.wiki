@@ -7,6 +7,8 @@ Het concept is als volgt. Wanneer een user zich aanmeld bij de dating app krijgt
 
 When a users beer profile corresponds more than 60% with another users beer profile, I want to match and open a direct chat, So I can match the two users with each other.
 
+Add your favourite beers using our Untappd API and find potential matches based on each others beer interests.
+
 ### Flow
 
 User completes beer profile questions, > Users beer profile matches >60% with another users beer profile > Users get matched-up and are able to chat with each other. 
