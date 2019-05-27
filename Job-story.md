@@ -12,5 +12,5 @@ When a users beer profile corresponds more than 60% with another users beer prof
 User completes beer profile questions, > Users beer profile matches >60% with another users beer profile > Users get matched-up and are able to chat with each other. 
 
 <div align="center">
- <img src="https://github.com/Root-ish/dating-repo/blob/master/repo-images/IMG_0400.jpg" alt=“Drinkers logo” width=50% height=auto>
+ <img src="https://github.com/Root-ish/dating-repo/blob/master/repo-files/images/logo-color.png" alt=“Drinkers logo” width=50% height=auto>
 </div>
