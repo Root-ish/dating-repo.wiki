@@ -1,8 +1,19 @@
 # Project Tech Requirements 
 
-The requirements for Project Tech are : 
+## Must
 
-###
+- Users should be able to add beers.
+- Users should be able to match based on their beer preference.
 
-- App is working
+## Should 
+
+- Users can view bars that provide beers they like.
 - 
+
+## Could
+
+- Users can order beers though the app.
+
+## Would
+
+- Users 
