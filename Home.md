@@ -1,5 +1,5 @@
 <div align="center">
- <img src="https://github.com/Root-ish/dating-repo/blob/master/repo-images/logo-color.png" alt=“Drinkers logo” width=50% height=auto>
+ <img src="https://github.com/Root-ish/dating-repo/blob/master/repo-files/images/logo-color.png" alt=“Drinkers logo” width=50% height=auto>
 <h2>Drink. Match. Love</h2>
 </div>
 
