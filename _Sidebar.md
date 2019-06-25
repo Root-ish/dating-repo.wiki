@@ -22,3 +22,4 @@
 - [Structure](https://github.com/Root-ish/dating-repo/wiki/Structure)
 - [Editor-and-Local-Machine](https://github.com/Root-ish/dating-repo/wiki/Editor-and-Local-Machine)
 - [Github](https://github.com/Root-ish/dating-repo/wiki/Github)
+- [Linter](https://github.com/Root-ish/dating-repo/wiki/Linter)
