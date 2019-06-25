@@ -15,6 +15,8 @@ JShint is the bigger brother ( fork ) of JSLint. It’s more configurable and ha
 [ESLint - Pluggable JavaScript linter](https://eslint.org)
 ESLint is the most recent linter, custom rules can be added and is perfectly comparable with ES6. It has a large community and is updated frequently. I discovered Airbnb and Google even have shared their own .eslintrc files. As Airbnb is often involved in the best practices it only makes sense choosing ESLint as well as the special configurations for React and Angular frameworks. ( ESLint is the only linter supporting JSX ) As this is the most recent linter Barney Stinson would have said “New is always better”
 
+![](https://github.com/Root-ish/dating-repo/blob/master/repo-files/images/barney.gif)
+
 ## .eslintrc
 For the team project we used the following rules : 
 ```
