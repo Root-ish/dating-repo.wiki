@@ -21,3 +21,4 @@
 - [API fetching](https://github.com/Root-ish/dating-repo/wiki/API-Fetching)
 - [https://github.com/Root-ish/dating-repo/wiki/Structure](Structure)
 - [https://github.com/Root-ish/dating-repo/wiki/Editor-and-Local-Machine](Editor-and-Local-Machine)
+- [https://github.com/Root-ish/dating-repo/wiki/Github](Github)
