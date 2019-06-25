@@ -3,11 +3,11 @@ I use [Atom](https://atom.io)  the “hackable” editor, I tried a few differen
 
 In Atom I installed a few plugins :
 
-- Atom-beautify ( Adds beautifier for JS, HTML and CSS. )
-- File-icons ( Adds funny file icons in the file panel )
-- Highlight-selected (  Highlights the current word selected, very useful for a quick overview )
-- Language-ejs (  Adds a different support for EJS files )
-- Platformio-ide-terminal (  Adds a terminal to Atom )
+- Atom-beautify ( Adds beautifier for JS, HTML and CSS. I use this for quickly making code beautiful. )
+- File-icons ( Adds funny file icons in the file panel, I like to see the visual differences in files, instead of file extensions. )
+- Highlight-selected (  Highlights the current word selected, very useful for a quick overview in JavaScript code. )
+- Language-ejs (  Adds a different support for EJS files, I'm learning React and it was recommended I to install. )
+- Platformio-ide-terminal (  Adds a terminal to Atom, This is very useful as I no longer have to switch between the terminal and Atom. )
 
 The linter plugins :
 - Intentions
